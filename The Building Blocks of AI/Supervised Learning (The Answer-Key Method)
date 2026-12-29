@@ -1,0 +1,5 @@
+Supervised Learning (The Answer-Key Method)
+
+The concept: You train the algorithm on labelled data—every example already has the right answer attached. The model learns to map inputs to outputs (e.g., spam vs. not spam, predicting house prices).
+
+The analogy: Studying with flashcards that have the answer on the back. You look at the question (input), guess, flip it over to check the label (correct answer), and correct yourself until you get them right.
