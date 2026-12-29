@@ -1,0 +1,6 @@
+he concept: Overfitting happens when a model learns its training data too well—memorising every tiny quirk and noise in the examples instead of the actual underlying rule. It scores near-100% on training data but flops on new, real-world data.
+
+The analogy: Picture a student preparing for a math exam by memorising the exact 50 questions and answers from last year's paper without learning the formulas.
+
+On a mock test using those exact 50 questions: 100/100.
+On the real exam, where the same formulas are used with different numbers: Fail.
