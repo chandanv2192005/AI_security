@@ -1,0 +1,3 @@
+The concept: A hybrid approach using a small batch of labelled data plus a massive pile of unlabelled data. It's used when paying human experts to label every single sample is too slow or expensive (like labelling millions of malware samples or medical scans).
+
+The analogy: A senior SOC analyst manually labels 50 suspicious logs as "benign" or "malicious" to show an intern what to look for, then hands the intern 50,000 unlabelled logs to sort using those 50 examples as a guide.
