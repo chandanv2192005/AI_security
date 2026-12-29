@@ -1,0 +1,3 @@
+The concept: No fixed dataset at all. An agent interacts with an environment, takes actions, and gets rewards (for good moves) or penalties (for bad moves). Over time, it learns the strategy that maximises its total reward.
+
+The analogy: Training a dog (or playing a video game without a tutorial). The dog tries sitting → gets a treat (+1 reward). It chews the sofa → gets scolded (-1 penalty). Nobody handed it a spreadsheet of rules; it learned purely by acting and reacting to feedback.
