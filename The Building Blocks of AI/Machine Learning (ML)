@@ -1,0 +1,6 @@
+The concept: ML is a subfield of AI where you don't write step-by-step rules for the computer. Instead, you feed it massive amounts of data, and the algorithm figures out the patterns on its own.
+
+The analogy: Imagine trying to teach someone to spot a scam UPI message:
+
+Traditional programming (hand-coded rules): You write a giant checklist—"If it contains the word 'lottery', 'urgent', or 'click here', flag it." The moment a scammer writes "Kindly verify your KYC immediately," your checklist fails.
+Machine Learning: You hand a new hire 100,000 real scam messages and 100,000 genuine bank alerts. You don't give them a checklist; they read them all and develop an intuition for the subtle patterns, phrasing, and structure of scams.
