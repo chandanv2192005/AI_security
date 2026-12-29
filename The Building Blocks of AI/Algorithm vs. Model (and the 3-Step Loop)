@@ -1,0 +1,7 @@
+The concept: An ML algorithm is the mathematical recipe used to learn from data. Once you feed data into that algorithm and finish training it, the final output you actually deploy is the ML model.
+
+Every algorithm learns by repeating the same 3-part loop:
+
+Decision process: Makes a guess/prediction from the input data.
+Error function: Measures how wrong that guess was.
+Model optimisation process: Tweaks the internal math so the next guess is closer to the truth.
