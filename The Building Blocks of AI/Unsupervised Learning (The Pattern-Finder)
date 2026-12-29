@@ -1,0 +1,3 @@
+The concept: You feed the algorithm unlabelled data with no answer key. It has to discover hidden structure, groupings (clusters), or weird outliers (anomalies) on its own—like spotting unusual spikes in network traffic.
+
+The analogy: Someone dumps a box of 1,000 foreign coins on your table without telling you what they are. You don't know their names or values, so you sort them into piles by size, colour, and weight. If one coin is huge and square, it immediately stands out as an anomaly.
