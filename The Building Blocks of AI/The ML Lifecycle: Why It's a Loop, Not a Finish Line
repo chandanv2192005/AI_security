@@ -1,0 +1,8 @@
+Building an ML model is like training a rookie security guard for a tech park:
+
+Define the problem: Decide what the guard is actually watching for (e.g., "Stop unauthorised visitors" = "Flag spam emails").
+Collect, clean, and prepare data: Give the guard clear ID photos and visitor logs. If the photos are blurry or mislabelled, the guard learns the wrong faces. (Garbage in, garbage out.)
+Train the model: The guard studies thousands of past entries to learn what normal visitors look like versus intruders.
+Evaluate and tune: Run mock drills with test visitors the guard hasn't seen before. Adjust their instructions until they stop missing intruders and stop blocking actual employees.
+Deploy: Put the guard at the real front gate.
+Monitor and retrain: Attackers adapt—they start wearing fake lanyards or tailgating. You have to keep reviewing the guard's performance and retraining them on new tricks. That's why ML is an iterative loop, not a one-time setup.
