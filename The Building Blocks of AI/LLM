@@ -1,0 +1,5 @@
+Under the hood, an LLM doesn't "compose an essay" in its head and type it out. It takes your prompt, calculates the probability of every possible next word (technically token—a word or word-piece), picks one, appends it to the sentence, and repeats that cycle until the reply is finished.
+
+Look at the diagram above: given the prompt Deep Learning is very, the LLM doesn't pick a fixed dictionary answer—it scores candidates across its vocabulary (powerful at 43%, innovative at 37%, complex at 15%, weak at 3%, limited at 1%). The Decoding Algorithm then selects one (here, powerful), and on the very next pass the LLM receives Deep Learning is very powerful to guess the word after that.
+
+The analogy: Think of phone keyboard autocomplete, scaled way up. Your phone mostly peeks at the last one or two words you typed to suggest the next one. An LLM reads your entire prompt, remembers the topic, tone, and formatting rules, and plays out that guessing game fast enough to stream whole paragraphs.
