@@ -1,0 +1,5 @@
+Older language models read text strictly one word after another, so by the end of a long paragraph they often lost track of what happened at the start. Transformers process the words in parallel and use attention to assign importance scores showing which words depend on which other words.
+
+Look at the room's sentence: "The bank approved the loan because it was financially stable."
+Attention weighs every word against every other word and scores a stronger connection between "it" and "the bank" (the entity approving loans based on its own balance sheet) than between "it" and "the loan".
+The analogy: Older models read a whiteboard through a tiny pinhole, sliding left to right and relying on shaky memory. A Transformer steps back to see the entire board at once, drawing glowing highlighter lines between words that explain each other.
