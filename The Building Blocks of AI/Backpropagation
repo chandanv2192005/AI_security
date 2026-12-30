@@ -1,0 +1,8 @@
+At the start, the model's guesses are random gibberish. Each time it guesses wrong, an algorithm calculates how far off it was and traces backward through the network to nudge the relevant parameters so the actual next word scores a bit higher next time. Repeating that trillions of times shapes a fluent language model.
+
+The analogy: Imagine a trainee operating a soundboard with billions of unmarked knobs (parameters) inside a library full of books where the last word of every sentence is covered by a sticky note:
+
+They read "The capital of India is ___" and, since the knobs start out scrambled, they blurt out "mango."
+They peel off the sticky note and see "New Delhi."
+They walk backward through the switches that produced that bad guess and tweak them slightly so "New Delhi" is more likely next time (backpropagation).
+After reading trillions of masked sentences, the knobs settle into settings that capture how language works.
