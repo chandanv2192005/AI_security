@@ -1,0 +1,3 @@
+The concept: To make those guesses accurate without humans hand-labelling trillions of sentences, LLMs go through pre-training:
+
+Unlabelled fill-in-the-blank: The model reads huge piles of raw text—GPT-3 alone was trained on roughly 2,600 years' worth of nonstop human reading—with the last word hidden, and tries to predict it.
