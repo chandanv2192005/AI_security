@@ -1,0 +1,6 @@
+The concept: Many people think Deep Learning just means "unlabelled data." That's a trap—DL can use labelled or unlabelled data. The actual difference between Traditional ML and Deep Learning is who extracts the features (the important clues) from the raw data.
+
+The analogy: Imagine training someone to spot counterfeit ₹500 notes:
+
+Traditional ML (Manual Feature Extraction): A human expert first tells the computer what to measure: "Check the thickness of the paper, the position of the security thread, and the exact shade of green." The algorithm only learns from those pre-selected clues.
+Deep Learning (Automatic Feature Extraction): You hand the neural network 100,000 raw, high-res photos of real and fake notes and say "Figure it out." Its hidden layers automatically discover the subtle ink textures, micro-lettering, and paper patterns on their own—no human hand-holding required.
