@@ -1,0 +1,2 @@
+Prompt injection (left): Targets the application's system prompt (RULES: {{USER INPUT}}) to break system behavior—like making a bot drop character, reveal its internal prompt, or run a forbidden task.
+Jailbreak (right, AML.T0054): Targets the base LLM's built-in safety guardrails (shaped by RLHF) to make it generate restricted or harmful outputs.
