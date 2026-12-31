@@ -1,0 +1,3 @@
+The concept: An attacker secretly alters or injects rigged examples into the training dataset before the model learns from it (or into a knowledge database in RAG poisoning, AML.T0070). Because the model dutifully adjusts its parameters (weights and biases) to match whatever data it sees, it learns the attacker's sabotage as truth.
+
+The analogy: Imagine training a rookie food inspector to spot spoiled milk—except someone sneaks into the training lab and swaps the labels on 200 bottles of sour milk to say "Fresh." The inspector doesn't get hacked on the job; they pass every exam honestly and then calmly stamp spoiled batches as safe. In cybersecurity, poisoning a spam filter's training data teaches it to wave an attacker's phishing emails straight into the inbox.
